@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/DevOpsStats.Ui/">
+    <File Path="DevOpsStats.Ui/.gitignore" />
+    <File Path="DevOpsStats.Ui/eslint.config.js" />
+    <File Path="DevOpsStats.Ui/index.html" />
+    <File Path="DevOpsStats.Ui/package-lock.json" />
+    <File Path="DevOpsStats.UI/package.json" />
+    <File Path="DevOpsStats.Ui/README.md" />
+    <File Path="DevOpsStats.UI/vite.config.js" />
+  </Folder>
+  <Folder Name="/DevOpsStats.Ui/public/">
+    <File Path="DevOpsStats.UI/public/index.html" />
+    <File Path="DevOpsStats.Ui/public/vite.svg" />
+  </Folder>
+  <Folder Name="/DevOpsStats.Ui/src/">
+    <File Path="DevOpsStats.Ui/src/app.jsx" />
+    <File Path="DevOpsStats.Ui/src/main.jsx" />
+    <File Path="DevOpsStats.Ui/src/statsChart.jsx" />
+    <File Path="DevOpsStats.Ui/src/styles.css" />
+  </Folder>
+  <Folder Name="/README/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="DevOpsStats.Api/DevOpsStats.Api.csproj" />
+  <Project Path="DevOpsStats/DevOpsStats.csproj" />
+</Solution>

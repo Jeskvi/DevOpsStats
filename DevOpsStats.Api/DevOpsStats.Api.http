@@ -1,0 +1,6 @@
+@DevOpsStats.Api_HostAddress = http://localhost:5216
+
+GET {{DevOpsStats.Api_HostAddress}}/statistics/
+Accept: application/json
+
+###
